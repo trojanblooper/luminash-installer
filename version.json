@@ -1,6 +1,6 @@
 {
-    "latest": "1.68",
-    "download_url": "https://github.com/trojanblooper/luminash-installer/releases/download/v1.68/Luminash_Super_v1.68.msi",
+    "latest": "1.69",
+    "download_url": "https://github.com/trojanblooper/luminash-installer/releases/download/v1.69/Luminash_Super_v1.69.msi",
     "release_notes": "Hitpay Payment fix, Animation Printing, Layout, Customer Contact, Camera Checking, (NEW) DNP Print Counter, 3rd Printer, Fix Voucher, Operator Menu, Keyboard, Remote Print, Remote Upload, Stability",
     "release_date": "2026-12-14",
     "min_supported": "1.0"
